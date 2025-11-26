@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Music: Music Playlist with Shuffle and History</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="app">
+    <header class="topbar">
+      <div class="logo">🎧 <span>Smart Music: Playlist, Shuffle & History</span></div>
+
+      <div class="subtitle">Neon music player • Playlist • Shuffle • History</div>
+    </header>
+
+    <main class="center">
+      <section class="player-wrap">
+        <div class="cover" id="cover"></div>
+      <div class="now">
+  <h2 id="nowTitle">Select a song</h2>
+  <p id="nowArtist">—</p>
+  <audio id="audio" preload="metadata"></audio>
+
+  <div class="progress-container" id="progress-container">
+    <div class="progress-bar" id="progress-bar"></div>
+  </div>
+  <div class="time-display">
+    <span id="currentTime">0:00</span> / <span id="duration">0:00</span>
+  </div>
+  <div class="controls">
+    <button id="prev" class="neon">Prev</button>
+    <button id="play" class="play neon">Play</button>
+    <button id="next" class="neon">Next</button>
+  </div>
+
+<div class="small-controls">
+  <button id="shuffle" title="Shuffle" class="pill">Shuffle</button>
+  <button id="repeat" title="Repeat" class="pill">Repeat</button>
+</div>
+      </section>
+      <section class="tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" data-tab="playlist">Playlist</button>
+    <button class="tab-btn" data-tab="history">History</button>
+  </div>
+
+  <div class="tab-body" id="playlistTab">
+    <ul id="playlist"></ul>
+  </div>
+
+  <div class="tab-body hidden" id="historyTab">
+    <ol id="history"></ol>
+  </div>
+</section>
+
+      
+    </main>
+
+    <footer class="foot">BeatFlow Neon Player</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
